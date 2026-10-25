@@ -1,0 +1,22 @@
+Demo photos from Unsplash (https://unsplash.com/license) - free for commercial use, no attribution required.
+restaurant.jpg  - Zoshua Colah        https://unsplash.com/photos/gep3f7NQzZY
+clinic.jpg      - Atikah Akhtar       https://unsplash.com/photos/XJptUS8nbhs
+brass.jpg       - Sven Daniel         images.unsplash.com/photo-1666634157070-6fd830fb5672
+boutique.jpg    - Bella Pon Fruitsia  https://unsplash.com/photos/wcgCFUi_Zws
+
+Gym demo (Unsplash License):
+gym-hero.webp        - Ambitious Studio* | Rick Barrett  photo-1689877020200-403d8542d95d
+gym-strength.webp    - Victor Freitas                    photo-1526401485004-46910ecc8e51
+gym-functional.webp  - Ambitious Studio* | Rick Barrett  photo-1597076537061-a6b58163aa45
+gym-hiit.webp        - Karsten Winegeart                 photo-1599058917212-d750089bc07e
+gym-yoga.webp        - Samantha Sheppard                 photo-1646239646963-b0b9be56d6b5
+gym-personal.webp    - Vitaly Gariev                     photo-1758875569399-99a7d80ace43
+gym-nutrition.webp   - Anna Pelzer                       photo-1512621776951-a57141f2eefd
+Jewellery demo (Unsplash License):
+jewel-hero.webp      - Zayed Ahmed Zadu   photo-1758995115857-2de1eb6283d0
+jewel-necklace.webp  - Zayed Ahmed Zadu   photo-1758995115518-26f90aa61b97
+jewel-bridal.webp    - Shruti Singh       photo-1640183298005-3a4497cc6a37
+jewel-ring.webp      - Sabrianna          photo-1605100804763-247f67b3557e
+jewel-bangles.webp   - Zayed Ahmed Zadu   photo-1758995116383-f51775896add
+jewel-thali.webp     - Alessandro Sacchi  photo-1760630004439-18b3bbd826be
+jewel-earrings.webp  - PRAHANT STUDIO     photo-1787520309842-6a8e4b7cdd7f

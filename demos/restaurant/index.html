@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron Thali House — Restaurant Website Demo | Vivnix</title>
+<meta name="description" content="Demo restaurant website by Vivnix: menu, table booking and WhatsApp ordering for a Gujarati thali restaurant in Jamnagar.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://vivnix.in/demos/restaurant/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../demo.css?v=20261026">
+</head>
+<body class="theme-restaurant">
+    <div class="demo-ribbon">✨ This is a demo website designed by Vivnix. <a href="/portfolio/">Get a website like this from ₹5,999 →</a></div>
+
+    <header class="d-header">
+        <div class="d-header-inner">
+            <a href="#" class="d-logo">Saffron <span>Thali</span></a>
+            <button class="d-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+            <nav class="d-nav" aria-label="Main">
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#book">Book a Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="d-hero">
+            <div class="d-hero-inner">
+                <div>
+                    <span class="d-badge">⭐ Unlimited Gujarati Thali</span>
+                    <h1>Authentic Kathiyawadi Taste in the Heart of Jamnagar</h1>
+                    <p>Fresh rotlas, sev tameta, kadhi-khichdi and homemade sweets — served hot and unlimited, just like at home.</p>
+                    <div class="d-hero-actions">
+                        <a href="#book" class="d-btn d-btn-primary">Book a Table</a>
+                        <a href="https://wa.me/919890423661?text=Demo%20restaurant%20order" class="d-btn d-btn-wa" target="_blank" rel="noopener">Order on WhatsApp</a>
+                    </div>
+                </div>
+                <img class="d-hero-img" src="../img/restaurant.webp" alt="Gujarati thali with dal, sabzi, rice and sweets" width="1200" height="900" fetchpriority="high" decoding="async">
+            </div>
+        </section>
+
+        <section class="d-section" id="menu">
+            <div class="d-inner">
+                <h2 class="d-title">Our Menu</h2>
+                <p class="d-sub">Lunch 11:30 AM – 3:30 PM · Dinner 7:00 PM – 11:00 PM</p>
+                <div class="d-grid">
+                    <div class="d-card">
+                        <div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Thali.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></h3></div>
+                        <h3>Thali</h3>
+                        <ul class="d-list">
+                            <li><strong>Regular Gujarati Thali</strong><span>₹220</span></li>
+                            <li><strong>Kathiyawadi Special Thali</strong><span>₹280</span></li>
+                            <li><strong>Kids Thali</strong><span>₹150</span></li>
+                        </ul>
+                    </div>
+                    <div class="d-card">
+                        <div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Kathiyawadi.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></h3></div>
+                        <h3>Kathiyawadi</h3>
+                        <ul class="d-list">
+                            <li><strong>Sev Tameta + Bajra Rotla</strong><span>₹160</span></li>
+                            <li><strong>Lasaniya Bataka</strong><span>₹150</span></li>
+                            <li><strong>Ringan no Olo</strong><span>₹170</span></li>
+                        </ul>
+                    </div>
+                    <div class="d-card">
+                        <div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Sweets & Drinks.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></h3></div>
+                        <h3>Sweets &amp; Drinks</h3>
+                        <ul class="d-list">
+                            <li><strong>Shrikhand</strong><span>₹60</span></li>
+                            <li><strong>Basundi</strong><span>₹70</span></li>
+                            <li><strong>Masala Chaas</strong><span>₹30</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="d-section alt" id="about">
+            <div class="d-inner">
+                <h2 class="d-title">Why Families Love Us</h2>
+                <div class="d-stats">
+                    <div class="d-stat"><strong>12+</strong><span>Years serving Jamnagar</span></div>
+                    <div class="d-stat"><strong>30+</strong><span>Items in every thali</span></div>
+                    <div class="d-stat"><strong>100%</strong><span>Pure vegetarian</span></div>
+                    <div class="d-stat"><strong>AC</strong><span>Family dining hall</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="d-section" id="book">
+            <div class="d-inner">
+                <h2 class="d-title">Book a Table</h2>
+                <p class="d-sub">Your booking request goes straight to our WhatsApp.</p>
+                <form class="d-form" data-wa="919890423661" data-wa-title="Table booking (demo)">
+                    <label for="r-name">Name</label>
+                    <input id="r-name" name="Name" required>
+                    <label for="r-date">Date</label>
+                    <input id="r-date" name="Date" type="date" required>
+                    <label for="r-guests">Guests</label>
+                    <select id="r-guests" name="Guests"><option>2</option><option>4</option><option>6</option><option>8+</option></select>
+                    <button class="d-btn d-btn-primary" type="submit">Send Booking on WhatsApp</button>
+                    <p class="d-form-note">Demo form — messages go to Vivnix.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="d-footer">
+        <p>Saffron Thali House (demo) · Jamnagar, Gujarat</p>
+        <p>&copy; <span class="d-year"></span> · Website by <a href="/">Vivnix</a></p>
+    </footer>
+    <a href="https://wa.me/919890423661?text=Demo%20restaurant%20enquiry" class="d-wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+    <script src="/js/analytics.js?v=20261020" defer></script>
+    <script src="../demo.js?v=20261026" defer></script>
+</body>
+</html>

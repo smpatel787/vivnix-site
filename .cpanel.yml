@@ -1,0 +1,28 @@
+# cPanel Git deployment: copies ONLY the listed files to the live site.
+# Anything not listed here (AMC, RESUME, admin page, brief, backups) never reaches the server.
+# Set DEPLOYPATH to the site's document root as shown in cPanel (usually /home2/vivnix/public_html/).
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home2/vivnix/public_html/
+    - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp sitemap.xml $DEPLOYPATH
+    - /bin/cp robots.txt $DEPLOYPATH
+    - /bin/cp favicon.svg $DEPLOYPATH
+    - /bin/cp -R css $DEPLOYPATH
+    - /bin/cp -R js $DEPLOYPATH
+    - /bin/cp -R img $DEPLOYPATH
+    - /bin/cp -R blog $DEPLOYPATH
+    - /bin/cp -R demos $DEPLOYPATH
+    - /bin/cp -R portfolio $DEPLOYPATH
+    - /bin/cp -R privacy-policy $DEPLOYPATH
+    - /bin/cp -R terms $DEPLOYPATH
+    - /bin/cp -R website-amc $DEPLOYPATH
+    - /bin/cp -R website-redesign-jamnagar $DEPLOYPATH
+    - /bin/cp -R website-design-jamnagar $DEPLOYPATH
+    - /bin/cp -R website-design-rajkot $DEPLOYPATH
+    - /bin/cp -R ecommerce-website-jamnagar $DEPLOYPATH
+    - /bin/cp -R seo-services-jamnagar $DEPLOYPATH
+    - /bin/cp -R digital-marketing-jamnagar $DEPLOYPATH
+    - /bin/mkdir -p $DEPLOYPATH/festival-wrapper
+    - /bin/cp festival-wrapper/festival-config.json festival-wrapper/festival-wrapper.js festival-wrapper/festival-wrapper.css $DEPLOYPATH/festival-wrapper/

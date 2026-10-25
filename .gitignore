@@ -1,0 +1,20 @@
+# Private or internal files: never committed, never deployed
+.claude/
+.governor/
+.playwright-mcp/
+.vscode/
+AMC/
+RESUME*.md
+Live-unused/
+Live-backup-*/
+node_modules/
+*.png
+*.log
+.htaccess
+**/Bandhani Suit Set.webp
+demos/.governor/
+festival-wrapper/.governor/
+festival-wrapper/festival-admin.html
+festival-wrapper/TEAM-BRIEF.md
+festival-wrapper/README.md
+festival-wrapper/check-deploy.mjs

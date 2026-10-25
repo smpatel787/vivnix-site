@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Allow AI Search & Indexing Crawlers Explicitly
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Anthropic-ai
+Allow: /
+
+Sitemap: https://vivnix.in/sitemap.xml

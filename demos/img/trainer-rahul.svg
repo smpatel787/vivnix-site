@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Trainer portrait"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9704F"/><stop offset="1" stop-color="#7a2f1e"/></linearGradient>
+<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EED9C4"/><stop offset="1" stop-color="#d9b896"/></linearGradient>
+<linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a3626"/><stop offset="1" stop-color="#2C1810"/></linearGradient>
+</defs><rect width="400" height="400" fill="url(#bg2)"/><circle cx="200" cy="150" r="70" fill="#C2593F"/><path d="M60,400 C60,280 140,240 200,240 C260,240 340,280 340,400Z" fill="#2C1810"/></svg>

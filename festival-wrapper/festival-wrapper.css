@@ -1,0 +1,175 @@
+/* ==========================================================================
+   Vivnix Festival Offer Wrapper — styles
+   --------------------------------------------------------------------------
+   Every class is prefixed `vivnix-festival-`. Colours are set as CSS
+   variables on the wrapper root element only, never on :root or body.
+   ========================================================================== */
+
+.vivnix-festival-root {
+    --vivnix-festival-bg: #0f172a;
+    --vivnix-festival-text: #ffffff;
+    --vivnix-festival-accent: #fbbf24;
+    --vivnix-festival-accent-text: #0f172a;
+    --vivnix-festival-cta-bg: #10b981;
+    --vivnix-festival-cta-text: #ffffff;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    box-sizing: border-box;
+}
+.vivnix-festival-root *,
+.vivnix-festival-root *::before,
+.vivnix-festival-root *::after { box-sizing: border-box; }
+
+/* Preview inside the admin page: stays in its own box */
+.vivnix-festival-root.vivnix-festival-is-preview {
+    position: relative;
+    min-height: 320px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: repeating-linear-gradient(45deg, #e2e8f0 0 12px, #f1f5f9 12px 24px);
+}
+.vivnix-festival-root.vivnix-festival-is-preview .vivnix-festival-backdrop { position: absolute; }
+.vivnix-festival-root.vivnix-festival-is-preview.vivnix-festival-banner,
+.vivnix-festival-root.vivnix-festival-is-preview.vivnix-festival-corner { position: relative; top: auto; right: auto; bottom: auto; left: auto; width: 100%; }
+
+/* ---------- Shared card content ---------- */
+.vivnix-festival-card {
+    position: relative;
+    background-color: var(--vivnix-festival-bg);
+    background-size: cover;
+    background-position: center;
+    color: var(--vivnix-festival-text);
+    border-radius: 16px;
+    padding: 24px 22px 18px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+.vivnix-festival-badge {
+    display: inline-block;
+    background: var(--vivnix-festival-accent);
+    color: var(--vivnix-festival-accent-text);
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+.vivnix-festival-campaign { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85; }
+.vivnix-festival-headline { margin: 0 0 6px; font-size: 26px; line-height: 1.2; font-weight: 800; }
+.vivnix-festival-subtitle { margin: 0 0 8px; font-size: 16px; font-weight: 600; }
+.vivnix-festival-description { margin: 0 0 14px; font-size: 14px; line-height: 1.5; opacity: 0.92; }
+
+.vivnix-festival-countdown { margin: 0 0 14px; }
+.vivnix-festival-countdown-label { display: block; font-size: 12px; opacity: 0.85; margin-bottom: 6px; }
+.vivnix-festival-countdown-units { display: inline-flex; gap: 8px; }
+.vivnix-festival-countdown-unit {
+    min-width: 52px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 6px 4px;
+}
+.vivnix-festival-countdown-unit strong { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+.vivnix-festival-countdown-unit span { font-size: 11px; opacity: 0.85; }
+
+.vivnix-festival-cta {
+    display: inline-block;
+    background: var(--vivnix-festival-cta-bg);
+    color: var(--vivnix-festival-cta-text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 13px 22px;
+    border-radius: 10px;
+    min-height: 44px;
+    max-width: 100%;
+}
+.vivnix-festival-cta:focus-visible,
+.vivnix-festival-close:focus-visible,
+.vivnix-festival-later:focus-visible {
+    outline: 3px solid var(--vivnix-festival-accent);
+    outline-offset: 3px;
+}
+
+.vivnix-festival-terms { margin: 12px 0 0; font-size: 11px; line-height: 1.4; opacity: 0.75; }
+.vivnix-festival-footer { margin: 10px 0 0; font-size: 11px; opacity: 0.7; }
+
+.vivnix-festival-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    color: var(--vivnix-festival-text);
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+.vivnix-festival-close:hover { background: rgba(255, 255, 255, 0.3); }
+
+.vivnix-festival-later {
+    display: block;
+    margin: 10px auto 0;
+    background: none;
+    border: 0;
+    color: var(--vivnix-festival-text);
+    opacity: 0.8;
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+    min-height: 44px;
+}
+
+/* ---------- Popup (default) ---------- */
+.vivnix-festival-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10003;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(15, 23, 42, 0.7);
+}
+.vivnix-festival-popup { width: 100%; max-width: 400px; }
+.vivnix-festival-popup .vivnix-festival-card { padding-top: 34px; }
+
+/* ---------- Top banner ---------- */
+.vivnix-festival-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 10003; }
+.vivnix-festival-banner .vivnix-festival-card {
+    border-radius: 0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px 16px;
+    padding: 12px 52px 12px 16px;
+    text-align: left;
+}
+.vivnix-festival-banner .vivnix-festival-headline { font-size: 18px; margin: 0; }
+.vivnix-festival-banner .vivnix-festival-description,
+.vivnix-festival-banner .vivnix-festival-terms,
+.vivnix-festival-banner .vivnix-festival-footer,
+.vivnix-festival-banner .vivnix-festival-countdown,
+.vivnix-festival-banner .vivnix-festival-campaign { display: none; }
+.vivnix-festival-banner .vivnix-festival-close { top: 50%; transform: translateY(-50%); right: 6px; }
+
+/* ---------- Floating corner offer (top right, away from WhatsApp and AI chat) ---------- */
+.vivnix-festival-corner { position: fixed; top: 96px; right: 16px; z-index: 10003; width: min(300px, calc(100% - 32px)); }
+.vivnix-festival-corner .vivnix-festival-card { padding-top: 30px; }
+.vivnix-festival-corner .vivnix-festival-headline { font-size: 20px; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 480px) {
+    .vivnix-festival-headline { font-size: 22px; }
+    .vivnix-festival-banner .vivnix-festival-card { flex-direction: column; text-align: center; padding: 14px 44px 14px 12px; }
+    .vivnix-festival-corner { top: auto; bottom: 88px; right: 12px; }
+}
+
+/* ---------- Reduced motion: no animation at all ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .vivnix-festival-root * { transition: none !important; animation: none !important; }
+}

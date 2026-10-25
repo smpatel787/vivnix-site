@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CarePlus Dental Clinic — Clinic Website Demo | Vivnix</title>
+<meta name="description" content="Demo clinic website by Vivnix: treatments, doctor profile, timings and appointment booking for a dental clinic in Jamnagar.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://vivnix.in/demos/clinic/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../demo.css?v=20261026">
+</head>
+<body class="theme-clinic">
+    <div class="demo-ribbon">✨ This is a demo website designed by Vivnix. <a href="/portfolio/">Get a website like this from ₹5,999 →</a></div>
+
+    <header class="d-header">
+        <div class="d-header-inner">
+            <a href="#" class="d-logo">CarePlus <span>Dental</span></a>
+            <button class="d-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+            <nav class="d-nav" aria-label="Main">
+                <a href="#treatments">Treatments</a>
+                <a href="#doctor">Our Doctor</a>
+                <a href="#appointment">Appointment</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="d-hero">
+            <div class="d-hero-inner">
+                <div>
+                    <span class="d-badge">🦷 Painless Treatment</span>
+                    <h1>Healthy Smiles for the Whole Family</h1>
+                    <p>Modern dental care with digital X-ray, sterilised instruments and gentle treatment for kids and adults.</p>
+                    <div class="d-hero-actions">
+                        <a href="#appointment" class="d-btn d-btn-primary">Book Appointment</a>
+                        <a href="tel:+919890423661" class="d-btn d-btn-ghost">📞 Call Clinic</a>
+                    </div>
+                </div>
+                <img class="d-hero-img" src="../img/clinic.webp" alt="Modern dental treatment room with patient chair" width="1200" height="900" fetchpriority="high" decoding="async">
+            </div>
+        </section>
+
+        <section class="d-section" id="treatments">
+            <div class="d-inner">
+                <h2 class="d-title">Treatments</h2>
+                <p class="d-sub">Transparent pricing. Consultation ₹200.</p>
+                <div class="d-grid">
+                    <div class="d-card"><div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Teeth Cleaning.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></div><h3>Teeth Cleaning</h3><p>Scaling and polishing for fresh, healthy gums.</p><div class="d-price">from ₹800</div></div>
+                    <div class="d-card"><div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Root Canal.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></div><h3>Root Canal</h3><p>Single-sitting RCT with rotary instruments.</p><div class="d-price">from ₹3,500</div></div>
+                    <div class="d-card"><div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Braces Aligners.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></div><h3>Braces &amp; Aligners</h3><p>Metal, ceramic and clear aligner options.</p><div class="d-price">from ₹25,000</div></div>
+                    <div class="d-card"><div class="d-card-icon" aria-hidden="true"><img class="d-card-img" src="../img/Dental Implants.webp" alt="" width="233" height="148" loading="lazy" decoding="async"></div><h3>Dental Implants</h3><p>Permanent replacement for missing teeth.</p><div class="d-price">from ₹22,000</div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="d-section alt" id="doctor">
+            <div class="d-inner">
+                <h2 class="d-title">Clinic Timings</h2>
+                <div class="d-grid">
+                    <div class="d-card"><h3>👩‍⚕️ Your Dentist</h3><p>BDS, MDS — 10+ years of experience in family and cosmetic dentistry.</p></div>
+                    <div class="d-card"><h3>🕘 Timings</h3><ul class="d-list"><li><strong>Mon – Sat</strong><span>10 AM – 1 PM</span></li><li><strong></strong><span>5 PM – 9 PM</span></li><li><strong>Sunday</strong><span>Emergency only</span></li></ul></div>
+                    <div class="d-card"><h3>📍 Location</h3><p>Ground floor, near main road, Jamnagar. Parking available.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="d-section" id="appointment">
+            <div class="d-inner">
+                <h2 class="d-title">Book an Appointment</h2>
+                <p class="d-sub">We’ll confirm your slot on WhatsApp within 30 minutes.</p>
+                <form class="d-form" data-wa="919890423661" data-wa-title="Appointment request (demo)">
+                    <label for="c-name">Patient name</label>
+                    <input id="c-name" name="Name" required>
+                    <label for="c-phone">Phone</label>
+                    <input id="c-phone" name="Phone" type="tel" required>
+                    <label for="c-treat">Treatment</label>
+                    <select id="c-treat" name="Treatment"><option>Consultation</option><option>Cleaning</option><option>Root Canal</option><option>Braces</option><option>Implant</option></select>
+                    <label for="c-date">Preferred date</label>
+                    <input id="c-date" name="Date" type="date">
+                    <button class="d-btn d-btn-primary" type="submit">Request Appointment</button>
+                    <p class="d-form-note">Demo form — messages go to Vivnix.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="d-footer">
+        <p>CarePlus Dental Clinic (demo) · Jamnagar, Gujarat</p>
+        <p>&copy; <span class="d-year"></span> · Website by <a href="/">Vivnix</a></p>
+    </footer>
+    <a href="https://wa.me/919890423661?text=Demo%20clinic%20enquiry" class="d-wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+    <script src="/js/analytics.js?v=20261020" defer></script>
+    <script src="../demo.js?v=20261026" defer></script>
+</body>
+</html>
