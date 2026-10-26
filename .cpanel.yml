@@ -24,5 +24,8 @@ deployment:
     - /bin/cp -R ecommerce-website-jamnagar $DEPLOYPATH
     - /bin/cp -R seo-services-jamnagar $DEPLOYPATH
     - /bin/cp -R digital-marketing-jamnagar $DEPLOYPATH
+    - /bin/mkdir -p $DEPLOYPATH/campaign-carousel/images
+    - /bin/cp campaign-carousel/carousel.js campaign-carousel/carousel.css campaign-carousel/campaigns.json $DEPLOYPATH/campaign-carousel/
+    - /bin/cp -R campaign-carousel/images $DEPLOYPATH/campaign-carousel/
     - /bin/mkdir -p $DEPLOYPATH/festival-wrapper
     - /bin/cp festival-wrapper/festival-config.json festival-wrapper/festival-wrapper.js festival-wrapper/festival-wrapper.css $DEPLOYPATH/festival-wrapper/

@@ -371,6 +371,8 @@
         var shown = false;
         function show() {
             if (shown || isDismissed(config) || !isActive(config) || !deviceAllowed(config)) return;
+            /* the hero carousel already shows this campaign: don't repeat it as a pop-up */
+            if (document.querySelector('.vivnix-carousel-slide[data-campaign="' + config.campaignId + '"]')) return;
             shown = true;
             loadStyles();
             offer = buildOffer(config, { preview: false, onClose: function () { rememberDismiss(config); } });

@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "autoplay": true,
+    "intervalSeconds": 6,
+    "layout": "full",
+    "timezone": "India (+05:30). Campaign times are ISO dates with this offset. A campaign is live from startAt (inclusive) until endAt (exclusive)."
+  },
+  "campaigns": [
+    {
+      "id": "diwali-2026",
+      "festivalName": "Diwali",
+      "headline": "Your New Website for Less",
+      "description": "Start your business online this festive season. Free domain, hosting and business email for the first year.",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "desktopImage": "/campaign-carousel/images/diwali-2026-desktop-1.webp",
+      "mobileImage": "/campaign-carousel/images/diwali-2026-mobile-1.webp",
+      "ctaText": "Claim My Offer",
+      "ctaUrl": "https://wa.me/919890423661?text=Hi%20Vivnix%2C%20I%20want%20the%20Diwali%2020%25%20offer%20on%20a%20website",
+      "startAt": "2026-10-25T00:00:00+05:30",
+      "endAt": "2026-11-08T23:59:59+05:30",
+      "status": "published",
+      "enabled": true,
+      "sortOrder": 1,
+      "textMode": "image-only",
+      "textAlign": "center",
+      "textColor": "#ffffff",
+      "overlayStrength": 0.55
+    }
+  ]
+}

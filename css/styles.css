@@ -382,7 +382,10 @@ header {
     .nav-menu.open { display: flex; }
     .contact-header { gap: 8px; }
     .ai-widget-container { bottom: 90px; }
-    .hero-content { grid-template-columns: 1fr; text-align: center; }
+    .hero-content { grid-template-columns: minmax(0, 1fr); text-align: center; }
+    .grader-input-group { flex-wrap: wrap; }
+    .grader-input-group input { min-width: 0; width: 100%; }
+    .pricing-card.business { transform: none; }
     .footer-container { grid-template-columns: 1fr; }
     .estimator-card { grid-template-columns: 1fr; }
     .audit-categories-grid { grid-template-columns: 1fr; }
