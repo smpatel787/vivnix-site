@@ -204,7 +204,15 @@
     border-radius: 0;
 }
 /* Keeps the headline and button inside the frame when the wide screen crops the artwork */
-.vivnix-carousel-full .vivnix-carousel-slide img { object-position: 50% 85%; }
+/* Show the whole poster (its headline and button are never cropped); the blurred copy fills the sides */
+.vivnix-carousel-full .vivnix-carousel-slide img { object-fit: contain; object-position: 50% 50%; position: relative; z-index: 1; }
+.vivnix-carousel-full .vivnix-carousel-slide::before {
+    content: "";
+    position: absolute;
+    inset: -40px;
+    background: var(--vivnix-slide-bg) center / cover no-repeat;
+    filter: blur(24px) brightness(0.55);
+}
 .vivnix-carousel-full .vivnix-carousel-overlay { padding: 64px 56px 44px; }
 .vivnix-carousel-full .vivnix-carousel-headline { font-size: 40px; max-width: 640px; }
 .vivnix-carousel-full .vivnix-carousel-description { font-size: 16px; max-width: 560px; }

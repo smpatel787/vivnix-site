@@ -613,3 +613,9 @@ header {
 /* Homepage link to the AMC page */
 .amc-home-link { text-align: center; margin: 0; padding: 22px 20px; background: #f6f3ff; font-weight: 600; }
 .amc-home-link a { color: #5b21b6; }
+
+/* Diwali offer on homepage package prices (js/diwali-price-offer.js) */
+.price.diwali-struck { text-decoration: line-through; text-decoration-thickness: 3px; opacity: 0.7; }
+.diwali-offer { margin: -8px 0 18px; }
+.diwali-offer-badge { display: inline-block; background: #fbbf24; color: #0f172a; font-size: 13px; font-weight: 800; padding: 4px 12px; border-radius: 999px; }
+.diwali-offer-price { font-size: 34px; font-weight: 800; margin-top: 6px; }

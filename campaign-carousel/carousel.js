@@ -146,6 +146,8 @@
         li.setAttribute('aria-roledescription', 'slide');
         li.setAttribute('aria-label', (i + 1) + ' of ' + n + ': ' + c.headline);
         li.dataset.campaign = c.id;
+        /* the full-width banner uses this image as a blurred backdrop behind the poster */
+        if (c.desktopImage || c.mobileImage) li.style.setProperty('--vivnix-slide-bg', 'url("' + (c.desktopImage || c.mobileImage) + '")');
 
         var desktop = c.desktopImage || c.mobileImage;
         var mobile = c.mobileImage || c.desktopImage;
