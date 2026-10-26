@@ -24,6 +24,8 @@ A campaign appears on the website only when **all** of these are true:
 
 Times are India time (`+05:30`). `startAt` is included and `endAt` is excluded, so a campaign ending `2026-11-08T23:59:59+05:30` is live until that moment.
 
+Visitors can close the banner with the × button in its top-right corner. The original hero comes back and stays hidden for the rest of that browser session (closed in one tab, it stays closed in that tab). A new campaign ID shows the banner again.
+
 Campaigns are shown in `sortOrder` order. Images: the desktop image is used on screens wider than 767px and the mobile image below that. If only one image is set, it is used for both. If neither is set, the slide shows the text on a plain background.
 
 ## Campaign fields

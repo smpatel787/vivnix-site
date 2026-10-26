@@ -115,6 +115,27 @@
 .vivnix-carousel-prev { left: 10px; }
 .vivnix-carousel-next { right: 10px; }
 
+/* Close: top right, clear of the dots (which sit top centre) */
+.vivnix-carousel-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(15, 23, 42, 0.6);
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 3;
+}
+.vivnix-carousel-close:focus-visible {
+    outline: 3px solid #fbbf24;
+    outline-offset: 3px;
+}
+
 .vivnix-carousel-dots {
     position: absolute;
     top: 12px;

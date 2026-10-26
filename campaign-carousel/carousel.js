@@ -253,6 +253,9 @@
         if (n > 1) { root.appendChild(prev); root.appendChild(next); root.appendChild(dots); }
         if (canAutoplay) root.appendChild(pause);
         if (n > 1 && !canAutoplay) root.classList.add(PREFIX + 'manual');
+        if (opts.onClose) {
+            root.appendChild(button('close', 'Close offer banner', '×', function () { dismiss(); }));
+        }
         container.appendChild(root);
 
         var index = 0;
@@ -308,6 +311,12 @@
         go(0);
         sync();
 
+        function dismiss() {
+            clearInterval(timer);
+            root.parentNode && root.parentNode.removeChild(root);
+            opts.onClose && opts.onClose();
+        }
+
         return {
             root: root,
             go: go,
@@ -319,6 +328,16 @@
 
     function isLocalPreview() {
         return /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && /[?&]campaignPreview=1/.test(location.search);
+    }
+
+    /* A closed banner stays closed for this browser session. A new set of campaigns shows again. */
+    var DISMISS_KEY = PREFIX + 'dismissed';
+    function dismissedKey(list) { return list.map(function (c) { return c.id; }).join(','); }
+    function wasDismissed(list) {
+        try { return sessionStorage.getItem(DISMISS_KEY) === dismissedKey(list); } catch (e) { return false; }
+    }
+    function rememberDismissed(list) {
+        try { sessionStorage.setItem(DISMISS_KEY, dismissedKey(list)); } catch (e) { /* storage blocked: banner shows again on reload */ }
     }
 
     function init() {
@@ -341,6 +360,7 @@
                 });
                 if (!valid.length) return;
                 var list = valid.map(function (v) { return v.campaign; }).sort(function (a, b) { return a.sortOrder - b.sortOrder; });
+                if (wasDismissed(list)) return;
 
                 var settings = Object.assign({}, SETTINGS_DEFAULT, data.settings || {});
                 var layout = LAYOUTS.indexOf(settings.layout) === -1 ? 'full' : settings.layout;
@@ -356,7 +376,17 @@
                     heroVisual.appendChild(holder);
                     heroVisual.classList.add(PREFIX + 'active');
                 }
-                mount(holder, list, { settings: settings, preview: preview, layout: layout });
+                mount(holder, list, {
+                    settings: settings,
+                    preview: preview,
+                    layout: layout,
+                    onClose: function () {
+                        /* hand the page back to the original hero for the rest of this browser session */
+                        if (heroSection) heroSection.classList.remove(PREFIX + 'hide-hero');
+                        if (heroVisual) heroVisual.classList.remove(PREFIX + 'active');
+                        rememberDismissed(list);
+                    }
+                });
             })
             .catch(function (err) {
                 /* keep the original slider */
