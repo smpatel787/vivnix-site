@@ -170,7 +170,7 @@
 .vivnix-carousel-pause {
     position: absolute;
     top: 10px;
-    right: 10px;
+    right: 54px; /* sits left of the close button */
     width: 40px;
     height: 40px;
     border: 0;
@@ -196,14 +196,15 @@
 
 .vivnix-carousel-full {
     aspect-ratio: 4 / 3;
-    max-height: 88vh;
+    /* leaves room under the banner so the poster's own "Shop now" button clears the cookie notice */
+    max-height: calc(100vh - 170px);
     height: auto;
     width: 100%;
     max-width: none;
     border-radius: 0;
 }
 /* Keeps the headline and button inside the frame when the wide screen crops the artwork */
-.vivnix-carousel-full .vivnix-carousel-slide img { object-position: 50% 40%; }
+.vivnix-carousel-full .vivnix-carousel-slide img { object-position: 50% 85%; }
 .vivnix-carousel-full .vivnix-carousel-overlay { padding: 64px 56px 44px; }
 .vivnix-carousel-full .vivnix-carousel-headline { font-size: 40px; max-width: 640px; }
 .vivnix-carousel-full .vivnix-carousel-description { font-size: 16px; max-width: 560px; }

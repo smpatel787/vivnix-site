@@ -221,7 +221,6 @@
         opts = opts || {};
         var settings = Object.assign({}, SETTINGS_DEFAULT, opts.settings || {});
         var n = campaigns.length;
-        var reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
         var root = el('section', 'root');
         root.setAttribute('role', 'region');
@@ -243,7 +242,8 @@
             dots.appendChild(d);
             return d;
         });
-        var canAutoplay = settings.autoplay && !reduced && n > 1 && !opts.preview;
+        /* Autoplay runs even with reduced-motion on (slides change without the fade); the pause button stays for anyone who wants it still */
+        var canAutoplay = settings.autoplay && n > 1 && !opts.preview;
         var pause = button('pause', 'Pause automatic rotation', '❚❚', function () {
             userPaused = !userPaused;
             pause.setAttribute('aria-label', userPaused ? 'Play automatic rotation' : 'Pause automatic rotation');
