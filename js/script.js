@@ -103,13 +103,13 @@ document.addEventListener('DOMContentLoaded', () => {
     ].filter(a => a.el);
 
     if (pageRange && totalDisplay) {
-        // Matches the pricing cards: Starter ₹12,999 (up to 3 pages),
-        // Business ₹19,999 (up to 7), Professional ₹25,999 (8–10), then ₹1,000 per extra page.
+        // Matches the pricing cards: Starter ₹10,499 (up to 3 pages),
+        // Business ₹16,999 (up to 7), Professional ₹22,999 (8–10), then ₹1,000 per extra page.
         function basePriceFor(pages) {
-            if (pages <= 3) return 12999;
-            if (pages <= 7) return 19999;
-            if (pages <= 10) return 25999;
-            return 25999 + (pages - 10) * 1000;
+            if (pages <= 3) return 10499;
+            if (pages <= 7) return 16999;
+            if (pages <= 10) return 22999;
+            return 22999 + (pages - 10) * 1000;
         }
 
         function calculateScope() {
@@ -300,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const AI_ANSWERS = [
         { match: /deliver|how long|time|days/i, reply: 'Most websites are delivered in 5–7 business days once we receive your business details.' },
         { match: /domain|hosting|email/i, reply: 'Yes! A domain, SSD cloud hosting, SSL and business email are free for the first year, then renew at server cost.' },
-        { match: /starter|5,?999|include|plan|price|cost/i, reply: 'The ₹12,999 Starter plan includes 3 pages, a free domain & hosting for 1 year, business email, a WhatsApp button, responsive design and 30 days of support.' }
+        { match: /starter|5,?999|include|plan|price|cost/i, reply: 'The ₹10,499 Starter plan includes 3 pages, a free domain & hosting for 1 year, business email, a WhatsApp button, responsive design and 30 days of support.' }
     ];
     const AI_FALLBACK = 'Thanks for your question! Tap the WhatsApp button or message +91 98904 23661 for an instant quotation.';
 

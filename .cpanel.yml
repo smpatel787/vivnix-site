@@ -9,6 +9,8 @@ deployment:
     - /bin/cp sitemap.xml $DEPLOYPATH
     - /bin/cp robots.txt $DEPLOYPATH
     - /bin/cp llms.txt $DEPLOYPATH
+    - /bin/cp google9eab3f4fb8e187ea.html $DEPLOYPATH
+    - /bin/cp 01f6c46b3e184e789fc962ae86f46ab5.txt $DEPLOYPATH
     - /bin/cp favicon.svg $DEPLOYPATH
     - /bin/cp -R css $DEPLOYPATH
     - /bin/cp -R js $DEPLOYPATH
