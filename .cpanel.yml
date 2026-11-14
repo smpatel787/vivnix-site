@@ -8,6 +8,7 @@ deployment:
     - /bin/cp index.html $DEPLOYPATH
     - /bin/cp sitemap.xml $DEPLOYPATH
     - /bin/cp robots.txt $DEPLOYPATH
+    - /bin/cp llms.txt $DEPLOYPATH
     - /bin/cp favicon.svg $DEPLOYPATH
     - /bin/cp -R css $DEPLOYPATH
     - /bin/cp -R js $DEPLOYPATH
@@ -19,6 +20,8 @@ deployment:
     - /bin/cp -R terms $DEPLOYPATH
     - /bin/cp -R website-amc $DEPLOYPATH
     - /bin/cp -R website-redesign-jamnagar $DEPLOYPATH
+    - /bin/cp -R website-design-manufacturers-jamnagar $DEPLOYPATH
+    - /bin/cp -R whatsapp-showroom-jamnagar $DEPLOYPATH
     - /bin/cp -R website-design-jamnagar $DEPLOYPATH
     - /bin/cp -R website-design-rajkot $DEPLOYPATH
     - /bin/cp -R ecommerce-website-jamnagar $DEPLOYPATH
