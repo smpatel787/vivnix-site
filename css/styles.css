@@ -418,7 +418,8 @@ header {
 .skip-link:focus { left: 8px; }
 
 /* Mobile nav toggle */
-.nav-toggle { display: none; background: none; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 22px; line-height: 1; padding: 6px 10px; cursor: pointer; color: #003d82; }
+@media screen and (min-width: 769px) { .nav-toggle { display: none; } }
+.nav-toggle { background: none; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 22px; line-height: 1; padding: 6px 10px; cursor: pointer; color: #003d82; }
 
 /* Hero image slider */
 .hero-slider { position: relative; aspect-ratio: 3 / 2; overflow: hidden; }
