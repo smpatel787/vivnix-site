@@ -12,6 +12,7 @@ deployment:
     - /bin/cp google9eab3f4fb8e187ea.html $DEPLOYPATH
     - /bin/cp 01f6c46b3e184e789fc962ae86f46ab5.txt $DEPLOYPATH
     - /bin/cp favicon.svg $DEPLOYPATH
+    - /bin/cp favicon.ico favicon-32x32.png favicon-16x16.png favicon-192.png favicon-256.png $DEPLOYPATH
     - /bin/cp -R css $DEPLOYPATH
     - /bin/cp -R js $DEPLOYPATH
     - /bin/cp -R img $DEPLOYPATH

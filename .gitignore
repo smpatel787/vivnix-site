@@ -9,6 +9,9 @@ Live-unused/
 Live-backup-*/
 node_modules/
 *.png
+!favicon*.png
+!img/logo-180.png
+!img/logo-512.png
 *.log
 .htaccess
 **/Bandhani Suit Set.webp
